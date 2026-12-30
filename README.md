@@ -51,6 +51,7 @@ Yoru only connects to other services for these:
 - **GitHub**, to check for updates
 - **Discord**, if you turn on Discord status. The video you're watching is shown on your profile
 - **open-meteo.com**, if you add a city for the weather. It gets the city, nothing about what you watch
+- **returnyoutubedislikeapi.com**, if you turn on dislike counts. It gets the ID of each video you open
 
 Yoru doesn't block ads or download videos.
 
